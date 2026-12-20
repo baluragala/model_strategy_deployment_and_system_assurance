@@ -67,7 +67,39 @@ proposal carries `origin="model:proposal"` rather than `origin="user:turn"`.
 | `INSTRUCTOR_NOTES.md` | minute-by-minute run sheet, discussion prompts, expected questions |
 | `deck/index.html` | 62-slide technical deck sharing the notebook's spine |
 | `deck-simple/index.html` | 43-slide plain-language version for non-technical audiences |
+| `game/index.html` | 51-slide interactive team game-show version |
+| `index.html` | landing page for GitHub Pages |
+| `.github/workflows/pages.yml` | publishes the decks to GitHub Pages |
 | `docs/superpowers/specs/` | design spec for the redesign |
+
+## Play it in the browser
+
+**Live:** https://baluragala.github.io/model_strategy_deployment_and_system_assurance/ (landing page)
+· [the game](https://baluragala.github.io/model_strategy_deployment_and_system_assurance/game/)
+· [technical deck](https://baluragala.github.io/model_strategy_deployment_and_system_assurance/deck/)
+· [plain-language deck](https://baluragala.github.io/model_strategy_deployment_and_system_assurance/deck-simple/)
+
+Every deck is a single self-contained `index.html` with no build step, so you can also just open the
+file locally. The site is published by `.github/workflows/pages.yml` on every push to `main`
+(one-time setup: **Settings → Pages → Source: GitHub Actions**).
+
+### `game/`: Nine Stages, the game
+
+A 51-slide team game-show version of the session, in the style of the
+[model-landscape quiz](https://baluragala.github.io/model-landscape-quiz/). Four teams, a live
+scoreboard, a timer and trainer notes; scores are saved in the browser, so a refresh is safe.
+
+| Block | Interactive pieces |
+|---|---|
+| 1 · Model class | burst and token sizing calculator, constraint-or-weight sorting game, scorecard fragility slider |
+| 2 · Families | family funnel with gate toggles, quizzes |
+| 3 · Hosting | router puzzle (reorder the four checks and watch R8 leak), capacity lab with the HA floor, latency lab |
+| 4 · Evaluation | incident replay, “whose fault?” poll, spot-the-bug (double points) |
+| 5 · Robustness | red-team arcade: toggle the six controls, watch attack success go 62% → 0% |
+| 6 · Capstone | release gate (sign the ADR, or quietly delete the check), canary drill with auto-rollback, `sovereign_only` prediction round, true-or-bluff lightning round |
+
+Keys: `←` `→` move · `N` trainer notes · `T` timer · `F` full screen · `Esc` close panels ·
+`#12` in the URL opens slide 12. **Teams → New game** clears saved scores.
 
 ## Two versions of the slides
 

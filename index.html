@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Model Strategy, Deployment & System Assurance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--c:#0f766e;--ink:#0b1f2a;--sun:#ffd23f;--pink:#ff6f7d;--sky:#c9f1e8}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--c);color:#fff;font:18px/1.5 Rubik,system-ui,sans-serif;display:grid;place-items:center;padding:24px}
+main{max-width:1000px;width:100%;display:grid;gap:22px}
+h1{font-size:clamp(32px,5vw,54px);line-height:1.05;margin:0}
+p{margin:0;max-width:62ch}
+.k{font-weight:700;color:var(--sun)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+a.card{display:flex;flex-direction:column;gap:8px;background:#fff;color:var(--ink);border-radius:24px;padding:22px 24px;text-decoration:none;border:4px solid transparent;transition:transform .15s}
+a.card:hover,a.card:focus-visible{transform:translateY(-4px);border-color:var(--sun);outline:none}
+a.card.star{background:var(--sun)}
+a.card b{font-size:24px;line-height:1.1}
+a.card small{color:#4a6170;font-size:15px}
+.tag{align-self:flex-start;border-radius:999px;padding:2px 12px;font-size:13px;font-weight:800;background:var(--sky)}
+.star .tag{background:var(--ink);color:#fff}
+</style>
+</head>
+<body>
+<main>
+  <p class="k">GenAI-C8 · Week 1 · Session 2</p>
+  <h1>Model Strategy, Deployment & System Assurance</h1>
+  <p>Nine connected stages that take an Enterprise IT Support Copilot from workload spec to release gate. Pick how you want to run the session.</p>
+  <div class="grid">
+    <a class="card star" href="game/"><span class="tag">New · interactive</span><b>Nine Stages: the game</b><small>Team game-show deck: quizzes, router puzzle, capacity and latency labs, incident replay, red-team arcade, capstone predictions.</small></a>
+    <a class="card" href="deck/"><span class="tag">Engineers</span><b>Technical deck</b><small>62 slides sharing the notebook’s spine, with real numbers, tables and code.</small></a>
+    <a class="card" href="deck-simple/"><span class="tag">Mixed audiences</span><b>Plain-language deck</b><small>43 slides built on one analogy: hiring, onboarding and reviewing a new teammate.</small></a>
+    <a class="card" href="https://colab.research.google.com/github/baluragala/model_strategy_deployment_and_system_assurance/blob/main/GenAI_C8_W1S2_Model_Strategy_Deployment_System_Assurance.ipynb"><span class="tag">Hands-on</span><b>The lab notebook</b><small>Open in Colab. Offline, deterministic, no API keys needed.</small></a>
+  </div>
+</main>
+</body>
+</html>
